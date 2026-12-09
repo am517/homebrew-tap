@@ -1,11 +1,8 @@
 class Jack < Formula
   desc "Tag and sort movie and TV files using TMDB and TheTVDB metadata"
   homepage "https://github.com/am517/windups"
-  # url and sha256 below are the last tagged release. They will be replaced
-  # when the next windups release is tagged; do not treat this formula as current
-  # with main until then.
-  url "https://github.com/am517/windups/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "f15a9eeea46e2468841e21c0017f3ab387488ba9b017ba3886e10e12bbd1df03"
+  url "https://github.com/am517/windups/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "dd7e1ec11da8c21fb582dbbd61839b5679c43fc6ebb7baf0c3bfb8ca55aa5bbe"
   license "MIT"
   head "https://github.com/am517/windups.git", branch: "main"
 

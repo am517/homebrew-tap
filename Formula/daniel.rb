@@ -1,8 +1,8 @@
 class Daniel < Formula
   desc "Catalog windup: takes handoffs and keeps the library"
   homepage "https://github.com/am517/windups"
-  # No tagged release includes Daniel yet. url and sha256 will be filled when
-  # the next windups release is tagged. Until then this formula is HEAD-only.
+  url "https://github.com/am517/windups/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "dd7e1ec11da8c21fb582dbbd61839b5679c43fc6ebb7baf0c3bfb8ca55aa5bbe"
   license "MIT"
   head "https://github.com/am517/windups.git", branch: "main"
 

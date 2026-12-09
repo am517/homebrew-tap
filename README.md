@@ -20,7 +20,8 @@ brew search font-saikanji
 ## Formulae
 
 - **jack**: tags and sorts movie and TV files using TMDB/TheTVDB metadata ([am517/windups](https://github.com/am517/windups), folder `jack/`). Install: `brew install am517/tap/jack`
-- **daniel**: catalog windup that takes handoffs and keeps the library ([am517/windups](https://github.com/am517/windups), folder `daniel/`). HEAD-only until the next windups release is tagged. Install: `brew install --HEAD am517/tap/daniel`
+- **daniel**: catalog windup that takes handoffs and keeps the library ([am517/windups](https://github.com/am517/windups), folder `daniel/`). Install: `brew install am517/tap/daniel`
+- **kate**: archives artwork as lossless JPEG XL ([am517/windups](https://github.com/am517/windups), folder `kate/`). Install: `brew install am517/tap/kate`
 
 ## Installation
 
